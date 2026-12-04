@@ -1,6 +1,6 @@
 /* Generated at build time. Do not edit. */
-const CACHE = "mala-igraonica-c7f6535f65";
-const PRECACHE = ["/apple-touch-icon.png","/assets/index-B0uEJzrf.css","/assets/index-B6ugL73a.js","/favicon.svg","/icon-192.png","/icon-512.png","/icon-maskable.png","/index.html","/manifest.webmanifest"];
+const CACHE = "mala-igraonica-6f99cdc82c";
+const PRECACHE = ["/apple-touch-icon.png","/assets/index-B0uEJzrf.css","/assets/index-CbYyhIKU.js","/favicon.svg","/icon-192.png","/icon-512.png","/icon-maskable.png","/index.html","/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -22,6 +22,7 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
   const path = url.pathname;
+  if (path === "/sw.js") return;
   event.respondWith((async () => {
     const cache = await caches.open(CACHE);
     const query = { ignoreVary: true, ignoreSearch: true };
