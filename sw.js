@@ -1,6 +1,6 @@
 /* Generated at build time. Do not edit. */
-const CACHE = "mala-igraonica-4c243f266b";
-const PRECACHE = ["/apple-touch-icon.png","/assets/index-BwlmWPqr.css","/assets/index-D7fjgtQv.js","/favicon.svg","/icon-192.png","/icon-512.png","/icon-maskable.png","/index.html","/manifest.webmanifest"];
+const CACHE = "mala-igraonica-b585c099fe";
+const PRECACHE = ["/apple-touch-icon.png","/assets/index-BwlmWPqr.css","/assets/index-CVGOzTRg.js","/favicon.svg","/icon-192.png","/icon-512.png","/icon-maskable.png","/index.html","/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(PRECACHE)));
