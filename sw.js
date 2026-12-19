@@ -1,5 +1,5 @@
 /* Generated at build time. Do not edit. */
-const CACHE = "mala-igraonica-7bd8e6cba2";
+const CACHE = "mala-igraonica-8fdc9ea116";
 const PRECACHE = ["/apple-touch-icon.png","/assets/index-BwlmWPqr.css","/assets/index-rwm_063c.js","/favicon.svg","/icon-192.png","/icon-512.png","/icon-maskable.png","/index.html","/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
